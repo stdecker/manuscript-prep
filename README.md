@@ -44,3 +44,13 @@ git clone <this repo> ~/.claude/skills/manuscript-prep
 ## Status
 
 Scripts tested on sample .docx and Markdown files. The skill itself hasn't been run end to end yet.
+
+## License
+
+Copyright (C) 2026 Stephen Decker
+
+Licensed under the GNU General Public License v3.0. See [LICENSE](LICENSE).
+
+You may use, modify and redistribute this, including commercially. Derivative
+works must carry the same license and keep this notice, so the credit and the
+freedoms travel together.

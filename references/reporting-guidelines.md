@@ -13,7 +13,7 @@ Pick the one that matches the study design and check Methods/Results against its
 | Prediction models | TRIPOD+AI | https://www.tripod-statement.org/ |
 | Anything else | EQUATOR search | https://www.equator-network.org/ |
 
-## ARRIVE 2.0 Essential 10 (most of Stephen's animal work)
+## ARRIVE 2.0 Essential 10 (animal research)
 
 1. Study design: groups, control, experimental unit (animal, litter, cage, fiber bundle)
 2. Sample size: n per group and how it was decided (power calculation or justification)
