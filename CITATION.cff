@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "manuscript-prep: manuscript development and journal formatting"
+abstract: "Develops a research manuscript from results, figures and analysis code, section by section in an order that puts facts before framing, and formats a finished manuscript to a target journal's requirements with a compliance checklist. Separates mechanical fixes from changes that alter what the paper claims."
+type: software
+authors:
+  - family-names: Decker
+    given-names: Stephen
+    alias: stdecker
+version: "0.1.0"
+date-released: "2026-12-12"
+license: GPL-3.0-or-later
+repository-code: "https://github.com/stdecker/manuscript-prep"
+keywords:
+  - "scientific writing"
+  - "manuscript preparation"
+  - "reporting guidelines"
+  - "journal formatting"
+  - "Claude skill"
